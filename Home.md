@@ -6,8 +6,8 @@ How to update the firmware:
 
 A firmware update is straightforward. Undo the six screws from the back of the cartridge and remove the PCB. Plug a USB C cable into a computer and plug the other end of the USB cable into the USB connector on the cartridge while holding down the small tactile button to the left of the USB connection. The PCB should never be plugged into the Colour Computer while you do this procedure or you will damage the cartridge PCB. The cartidge will now mount like a USB key on your computer. Copy across the firmware you have downloaded from the firmware page. The cartridge will then unmount itself and is ready for reinstallation in it’s case then will be ready for use. 
 
-<img width="1536" height="2048" alt="103ab888-93b6-41ee-8f81-cb00a7345dbc" src="https://github.com/user-attachments/assets/183521ed-72f7-49f7-8878-96595e169c39" />
-<img width="2048" height="1536" alt="69c8fe06-0ce2-4369-b124-d0d9e5e88fcf" src="https://github.com/user-attachments/assets/a22d3bd1-6be9-4f70-ac89-8db7a52e0cc6" />
-<img width="1536" height="2048" alt="1b790b35-577d-4925-a40d-1228b4e5e9b8" src="https://github.com/user-attachments/assets/1c107b67-1c2b-4cde-993f-0147b0e39295" />
-<img width="2048" height="1536" alt="ad6f50fd-aef3-4b97-8269-3588cbcdc7b8" src="https://github.com/user-attachments/assets/05bfe69e-5b8f-4d05-8e42-ddceab0f12a5" />
+<img width="153" height="204" alt="103ab888-93b6-41ee-8f81-cb00a7345dbc" src="https://github.com/user-attachments/assets/183521ed-72f7-49f7-8878-96595e169c39" />
+<img width="204" height="153" alt="69c8fe06-0ce2-4369-b124-d0d9e5e88fcf" src="https://github.com/user-attachments/assets/a22d3bd1-6be9-4f70-ac89-8db7a52e0cc6" />
+<img width="153" height="204" alt="1b790b35-577d-4925-a40d-1228b4e5e9b8" src="https://github.com/user-attachments/assets/1c107b67-1c2b-4cde-993f-0147b0e39295" />
+<img width="204" height="153" alt="ad6f50fd-aef3-4b97-8269-3588cbcdc7b8" src="https://github.com/user-attachments/assets/05bfe69e-5b8f-4d05-8e42-ddceab0f12a5" />
 
