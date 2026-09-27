@@ -1,4 +1,4 @@
-# Welcome to CoCo HDMI firmware page.
+# Welcome to CoCo HDMI Cart firmware page.
 
 ## Firmware Releases
 
