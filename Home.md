@@ -1,8 +1,10 @@
-Welcome to CoCo HDMI firmware page.
+# Welcome to CoCo HDMI firmware page.
+
+## Firmware Releases
 
 Latest release: [coco_hdmi_cart_3.uf2](https://github.com/bcg1976/coco_hdmi_firmware/raw/refs/heads/main/coco_hdmi_cart_3.uf2) (SHA1 0f2a5f1d3c8146a29969b08dbf396087e336a803)
 
-How to update the firmware:
+## How to update the firmware
 
 A firmware update is straightforward. Undo the six screws from the back of the cartridge and remove the PCB. Plug a USB C cable into a computer and plug the other end of the USB cable into the USB connector on the cartridge while holding down the small tactile button to the left of the USB connection. The PCB should never be plugged into the Colour Computer while you do this procedure or you will damage the cartridge PCB. The cartidge will now mount like a USB key on your computer. Copy across the firmware you have downloaded from the firmware page. The cartridge will then unmount itself and is ready for reinstallation in it’s case then will be ready for use. 
 
@@ -11,8 +13,9 @@ A firmware update is straightforward. Undo the six screws from the back of the c
 <img width="153" height="204" alt="1b790b35-577d-4925-a40d-1228b4e5e9b8" src="https://github.com/user-attachments/assets/1c107b67-1c2b-4cde-993f-0147b0e39295" />
 <img width="204" height="153" alt="ad6f50fd-aef3-4b97-8269-3588cbcdc7b8" src="https://github.com/user-attachments/assets/05bfe69e-5b8f-4d05-8e42-ddceab0f12a5" />
 
-CoCo 2 Game Test Set
+## CoCo 2 Game Test Set
 
+The following games cover the full range of modes that the Tandy Colour Computer 2 can run.
 
 | Cart | What it exercises | What you should see |
 | --- | --- | --- |
@@ -21,3 +24,9 @@ CoCo 2 Game Test Set
 | Dino Wars | CG3 pixels with SAM V6, so 128×192 of four-color pixels, plus the 6821 title | Playfield is full height, four colors. A 96-row picture stretched to fill the screen. Title stays green. |
 | Mega-Bug (26-3076) | RG6 bytes with SAM V4 | 256×96, not a full 192.  |
 | Cave Hunter (Mark Data) | Semigraphics-24: alpha bytes, graphics-sized SAM V, 64×192, eight colors plus black | Caves and text on one screen.  |
+
+## CoCo 3 Test Set
+
+Coming soon.
+
+
