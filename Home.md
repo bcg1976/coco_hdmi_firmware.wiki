@@ -4,7 +4,7 @@
 
 Latest release: 
 
-[coco_hdmi_cart_3.uf2](https://github.com/bcg1976/coco_hdmi_firmware/blob/main/coco_hdmi_cart_23.uf2) 
+[coco_hdmi_cart_23.uf2](https://github.com/bcg1976/coco_hdmi_firmware/blob/main/coco_hdmi_cart_23.uf2) 
 
 Previous releases:
 
