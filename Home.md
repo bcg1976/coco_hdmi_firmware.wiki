@@ -40,6 +40,6 @@ Coming soon.
 
 ## Found a bug?
 
-Do you have a game that doesn't work correctly? Please log a bug letting me know the machine, the software, your firmware version and the nature of the problem. Failing all that, email me here: [CoCo HDMI](mailto:bradley.goldsmith@gmail.com)
+Do you have a game that doesn't work correctly? Please log a bug letting me know the machine, the software, your firmware version and the nature of the problem. Failing all that, email me here: [bradley.goldsmith@gmail.com](mailto:bradley.goldsmith@gmail.com?subject=CoCo_HDMI)
 
 
