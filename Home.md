@@ -21,7 +21,7 @@ The following games cover the full range of modes that the Tandy Colour Computer
 | --- | --- | --- |
 | Pooyan (26-3048) | PMODE 3, CG6, 128×192, four colors, green/yellow/blue/red | Blocky true colors. Border and wolves stay on that green set. |
 | Zaxxon (Datasoft) | PMODE 4, RG6, 256×192, artifact colors, and SAM F moves every frame | Boot HDMI should match the composite picture, blue/orange/white. SW1 steps to flat green/black or buff/black, and the line still says RG6. Scroll should not tear or repeat a half-screen. |
-| Dino Wars | CG3 pixels with SAM V6, so 128×192 of four-color pixels, plus the 6821 title | Playfield is full height, four colors. A 96-row picture stretched to fill the screen. Title stays green. |
+| Dino Wars (Robert G. Kilgus) | CG3 pixels with SAM V6, so 128×192 of four-color pixels, plus the 6821 title | Playfield is full height, four colors. A 96-row picture stretched to fill the screen. Title stays green. |
 | Mega-Bug (26-3076) | RG6 bytes with SAM V4 | 256×96, not a full 192.  |
 | Cave Hunter (Mark Data) | Semigraphics-24: alpha bytes, graphics-sized SAM V, 64×192, eight colors plus black | Caves and text on one screen.  |
 
