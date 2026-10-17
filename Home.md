@@ -4,11 +4,17 @@
 
 Latest release: 
 
-[coco_hdmi_cart_24.uf2](https://github.com/bcg1976/coco_hdmi_firmware/blob/main/coco_hdmi_cart_24.uf2) - Adds read--only Orchestra-90 support
+[coco_hdmi_cart_29.uf2](https://github.com/bcg1976/coco_hdmi_firmware/blob/main/coco_hdmi_cart_24.uf2) - Adds Coco 1 font - Release 3
+
+[coco_hdmi_cart_dragon_29.uf2](https://github.com/bcg1976/coco_hdmi_firmware/blob/main/coco_hdmi_cart_dragon_29.uf2) - First public dragon release - Release 3
+
+NB: Dragon releases do not have any GIME support
 
 Previous releases:
 
-[coco_hdmi_cart_23.uf2](https://github.com/bcg1976/coco_hdmi_firmware/blob/main/coco_hdmi_cart_23.uf2) - Initial public release
+[coco_hdmi_cart_24.uf2](https://github.com/bcg1976/coco_hdmi_firmware/blob/main/coco_hdmi_cart_24.uf2) - Adds read--only Orchestra-90 support - Release 2
+
+[coco_hdmi_cart_23.uf2](https://github.com/bcg1976/coco_hdmi_firmware/blob/main/coco_hdmi_cart_23.uf2) - Initial public release - Release 1 - First 5 carts
 
 [coco_hdmi_cart_3.uf2](https://github.com/bcg1976/coco_hdmi_firmware/raw/refs/heads/main/coco_hdmi_cart_3.uf2) - Initial beta release
 
